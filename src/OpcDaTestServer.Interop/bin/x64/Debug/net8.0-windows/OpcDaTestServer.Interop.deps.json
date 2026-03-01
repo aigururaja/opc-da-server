@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "OpcDaTestServer.Interop/1.0.0": {
+        "runtime": {
+          "OpcDaTestServer.Interop.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "OpcDaTestServer.Interop/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

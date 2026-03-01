@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<OpcServerConfig>
+  <Server ProgId="OpcDa.TestServer.1" Description="OPC DA Test Server">
+
+    <Branch Name="Simulation">
+      <Branch Name="Random">
+        <Tag Name="Int1" DataType="Int32" SimType="Random" Min="0" Max="100" UpdateRate="1000"/>
+        <Tag Name="Int2" DataType="Int32" SimType="Random" Min="-50" Max="50" UpdateRate="500"/>
+        <Tag Name="Real1" DataType="Double" SimType="Random" Min="0.0" Max="100.0" UpdateRate="1000"/>
+        <Tag Name="Real2" DataType="Float" SimType="Random" Min="-10.0" Max="10.0" UpdateRate="500"/>
+      </Branch>
+
+      <Branch Name="Waves">
+        <Tag Name="Sine1" DataType="Double" SimType="Sine" Amplitude="50" Offset="50" Period="10000" UpdateRate="500"/>
+        <Tag Name="Sine2" DataType="Float" SimType="Sine" Amplitude="100" Offset="0" Period="30000" UpdateRate="1000"/>
+        <Tag Name="Square1" DataType="Int32" SimType="SquareWave" Min="0" Max="1" Period="5000" UpdateRate="500"/>
+        <Tag Name="Square2" DataType="Boolean" SimType="SquareWave" Min="0" Max="1" Period="3000" UpdateRate="500"/>
+      </Branch>
+
+      <Branch Name="Ramp">
+        <Tag Name="Ramp1" DataType="Int32" SimType="Ramp" Min="0" Max="100" Increment="1" UpdateRate="1000"/>
+        <Tag Name="Ramp2" DataType="Double" SimType="Ramp" Min="0.0" Max="10.0" Increment="0.1" UpdateRate="500"/>
+      </Branch>
+
+      <Branch Name="Constant">
+        <Tag Name="Pi" DataType="Double" SimType="Constant" Value="3.14159265" UpdateRate="5000"/>
+        <Tag Name="ServerName" DataType="String" SimType="Constant" Value="OPC DA Test Server" UpdateRate="5000"/>
+        <Tag Name="TrueValue" DataType="Boolean" SimType="Constant" Value="true" UpdateRate="5000"/>
+        <Tag Name="Answer" DataType="Int32" SimType="Constant" Value="42" UpdateRate="5000"/>
+      </Branch>
+    </Branch>
+
+    <Branch Name="Writable">
+      <Tag Name="Int1" DataType="Int32" SimType="Writable" Value="0" UpdateRate="1000"/>
+      <Tag Name="Int2" DataType="Int32" SimType="Writable" Value="0" UpdateRate="1000"/>
+      <Tag Name="Real1" DataType="Double" SimType="Writable" Value="0.0" UpdateRate="1000"/>
+      <Tag Name="Bool1" DataType="Boolean" SimType="Writable" Value="false" UpdateRate="1000"/>
+      <Tag Name="String1" DataType="String" SimType="Writable" Value="Hello OPC" UpdateRate="1000"/>
+    </Branch>
+
+  </Server>
+</OpcServerConfig>
